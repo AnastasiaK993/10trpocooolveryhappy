@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\builderreceipt1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\builderreceipt1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\receipt .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\receipt .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\htmlreceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\htmlreceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\txtreceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\txtreceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\htmltotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\htmltotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\htmlspisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\htmlspisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\htmlheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\htmlheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\txttotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\txttotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\txtspisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\txtspisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\txtheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\txtheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\ireceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\ireceiptfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\itotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\itotal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\ispisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\ispisok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\tenprakt\\tenprakt\\iheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C8AEBB-4D36-4622-F62C-48CE054E966F}|TenPrakt\\TenPrakt.csproj|solutionrelative:tenprakt\\iheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HtmlReceiptFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlReceiptFactory.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\HtmlReceiptFactory.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlReceiptFactory.cs",
+              "RelativeToolTip": "TenPrakt\\HtmlReceiptFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:14:29.855Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TxtReceiptFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtReceiptFactory.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\TxtReceiptFactory.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtReceiptFactory.cs",
+              "RelativeToolTip": "TenPrakt\\TxtReceiptFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:13:52.038Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HtmlTotal.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlTotal.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\HtmlTotal.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlTotal.cs",
+              "RelativeToolTip": "TenPrakt\\HtmlTotal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:13:13.007Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HtmlSpisok.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlSpisok.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\HtmlSpisok.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlSpisok.cs",
+              "RelativeToolTip": "TenPrakt\\HtmlSpisok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:12:39.769Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HtmlHeader.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlHeader.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\HtmlHeader.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\HtmlHeader.cs",
+              "RelativeToolTip": "TenPrakt\\HtmlHeader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:11:46.573Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TxtTotal.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtTotal.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\TxtTotal.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtTotal.cs",
+              "RelativeToolTip": "TenPrakt\\TxtTotal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:10:53.672Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TxtSpisok.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtSpisok.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\TxtSpisok.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtSpisok.cs",
+              "RelativeToolTip": "TenPrakt\\TxtSpisok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:10:04.271Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TxtHeader.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtHeader.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\TxtHeader.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\TxtHeader.cs",
+              "RelativeToolTip": "TenPrakt\\TxtHeader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:08:17.999Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IReceiptFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\IReceiptFactory.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\IReceiptFactory.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\IReceiptFactory.cs",
+              "RelativeToolTip": "TenPrakt\\IReceiptFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:07:47.754Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITotal.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\ITotal.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\ITotal.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\ITotal.cs",
+              "RelativeToolTip": "TenPrakt\\ITotal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:07:10.229Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISpisok.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\ISpisok.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\ISpisok.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\ISpisok.cs",
+              "RelativeToolTip": "TenPrakt\\ISpisok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:06:53.165Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IHeader.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\IHeader.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\IHeader.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\IHeader.cs",
+              "RelativeToolTip": "TenPrakt\\IHeader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T19:06:14.165Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Director.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Director.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\Director.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Director.cs",
+              "RelativeToolTip": "TenPrakt\\Director.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:30:59.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BuilderReceipt1.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\BuilderReceipt1.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\BuilderReceipt1.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\BuilderReceipt1.cs",
+              "RelativeToolTip": "TenPrakt\\BuilderReceipt1.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:24:16.004Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Cart.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\Cart.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Cart.cs",
+              "RelativeToolTip": "TenPrakt\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:10:22.795Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\MainPage.xaml",
+              "RelativeDocumentMoniker": "TenPrakt\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\MainPage.xaml",
+              "RelativeToolTip": "TenPrakt\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-18T17:29:17.542Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "TenPrakt\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\MainPage.xaml.cs*",
+              "RelativeToolTip": "TenPrakt\\MainPage.xaml.cs*",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:35:10.036Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Receipt .cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Receipt .cs",
+              "RelativeDocumentMoniker": "TenPrakt\\Receipt .cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\TenPrakt\\TenPrakt\\Receipt .cs",
+              "RelativeToolTip": "TenPrakt\\Receipt .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T06:13:11.234Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+﻿<Page x:Class="TenPrakt.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TenPrakt"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainPage">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBlock FontSize="30" >Список товаров</TextBlock>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center">
+            <ListView x:Name="ProductList"
+                  ItemsSource="{x:Static local:TovarbI.Product}"
+                  HorizontalAlignment="Stretch">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding name}" Width="150" VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding price}" Width="60" VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding opisanie}" Width="250" VerticalAlignment="Center"/>
+                            <Button Content="Добавить"
+                                Click="AddToCart_Click"
+                                Tag="{Binding}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+        </StackPanel>
+        <TextBlock FontSize="30"  Grid.Column="1">создание чека</TextBlock>
+        <StackPanel Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center">
+            <!--вводимые поля справа слева просто список продуктов и добавление их справа в создать чек 
+справа там сверху поля данных потом их проверка и после сохранение в html или txt
+товар можно добавит несколько раз и убрать его тоже можно-->
+
+          
+                <Label Content="номер счета" FontWeight="Bold"/>
+                <TextBox x:Name="NumberScore" Margin="0,5,0,10"/>
+
+                <Label Content="дата" FontWeight="Bold"/>
+                <DatePicker x:Name="SelectedDateR" Margin="0,5,0,10"/>
+
+                <Label Content="ФИО" FontWeight="Bold" />
+            <TextBox x:Name="FIO" Margin="0,5,0,10" />
+            
+            <ListView x:Name="CartList"
+                      ItemsSource="{x:Static local:Cart.Items}"
+                      Height="200">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding name}" Width="150" VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding price}" Width="60" VerticalAlignment="Center"/>
+                            <Button Content="Убрать"
+                                    Click="RemoveFromCart_Click"
+                                    Tag="{Binding}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            
+            <ComboBox x:Name="FileCombo" SelectedValuePath="Tag">
+                <ComboBoxItem Content="Сохранить в txt" Tag="txt_tip_file"/>
+                <ComboBoxItem Content="Сохранить в html" Tag="html_tip_file"/>
+                </ComboBox >
+            <Button Click="CreateButton" Content="Создать чек"></Button>
+        </StackPanel>
+       
+        <TextBlock Grid.Row="2" Grid.ColumnSpan="2" FontSize="30">
+            <Run Text="Всего сумма чека: "/>
+            <Run x:Name="TotalRun" Text="0"/>
+        </TextBlock>
+    </Grid>
+</Page>
